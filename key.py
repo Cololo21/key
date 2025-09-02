@@ -9,11 +9,11 @@ import colorama
 colorama.init()  # Soporte ANSI en Windows
 
 # ---------------- CONFIGURACIÓN ----------------
-BITCRACK_PATH = r"C:\Users\colol\Desktop_App\bitcrackrandomiser\bitcrack\cuBitcrack.exe"
+BITCRACK_PATH = r"C:\Users\bitcrack\cuBitcrack.exe"
 NUM_GPUS = 2
 TARGET_ADDRESS = "1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU"
-PROGRESS_FILE = r"C:\Users\colol\OneDrive\Escritorio\BTC\key_bitcrack_progress.json"
-FOUND_KEY_FILE = r"C:\Users\colol\OneDrive\Escritorio\BTC\found_key.txt"
+PROGRESS_FILE = r"C:\Users\Escritorio\BTC\key_bitcrack_progress.json"
+FOUND_KEY_FILE = r"C:\Users\Escritorio\BTC\found_key.txt"
 
 KEYSPACES = [
     (int("4000000000000000", 16), int("4FFFFFFFFFFFFFFF", 16)),  # GPU 0 corregido
@@ -176,3 +176,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
